@@ -1,0 +1,31 @@
+# Entorno y configuración local
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pem
+*.key
+
+# Datos descargados, cachés y artefactos regenerables
+/contexto/*.csv
+/contexto/*.descarga
+/data/
+/entrega/
+/results/ml/
+/results/diagnostico_fuentes.json
+/results/verificacion_*.json
+*.joblib
+*.parquet
+*.pbix
+*.abf
+*.zip
+
+# Documentos académicos y temporales de Office
+*.docx
+*.pptx
+*.xlsx
+~$*
